@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La mejor pagina de comida - Clon</title>
+    <link rel="stylesheet" href="stylepeya.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="logo"><strong>PanxoYa</strong></div>
+        <div class="search"><input type="text" placeholder="Escribe lo que buscas..."></div>
+        <a href="registro.html"> registrarse</a>
+        <a href="contacto.png">contacto</a>
+        <a href="https://i.pinimg.com/originals/07/2c/88/072c88a8010e52504af050f9388c41f1.gif">Necesitas ayuda</a>
+    </header>
+
+    <div class="container">
+        <h2>Restaurantes cerca de ti</h2>
+
+        <div class="grid-restaurantes">
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.T03aJagv5g4JwoG0Di4gFwHaEb?pid=Api&P=0&h=180" alt="Pizza">
+                <div class="card-content">
+                    <span class="tag">Envío Gratis</span>
+                    <h3>Pizzería Roma</h3>
+                    <p>⭐ 4.5 | 20-30 min</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.G_7MteryrKkJIwxgsDf3cQHaE5?pid=Api&P=0&h=180" alt="Burger">
+                <div class="card-content">
+                    <span class="tag">Promo 2x1</span>
+                    <h3>Burger King-ish</h3>
+                    <p>⭐ 4.2 | 15-25 min</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://thumbs.dreamstime.com/z/botellas-de-las-bebidas-los-licores-rhum-gin-alcohol-vodkas-102621812.jpg" alt="Alcohol">
+                <div class="card-content">
+                    <span class="tag">Promo 20%DCTO con tarjetas masterplop</span>
+                    <h3>ALCOHOL A DOMICILIO</h3>
+                    <p>⭐ 4.2 | 15-25 min</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.N3aS3N1SOvlC3vU73d0PjwHaE7?pid=Api&P=0&h=180" alt="Nicol Sushi">
+                <div class="card-content">
+                    <span class="tag">Promo "Lleva un dulce y te llevas 1 hanroll gratis"</span>
+                    <h3>Nicol Sushi</h3>
+                    <p>⭐ 4.9 | 40-60 min</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/5187590/pexels-photo-5187590.jpeg" alt="sexshop">
+                <div class="card-content">
+                    <span class="tag">Promo 20%DCTO enviando pack a soporte</span>
+                    <h3>Juguetes sexuales</h3>
+                    <p>⭐ 5.0 | 15-25 min</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="metodo-pago">
+            <h3>¿Cómo quieres pagar tu pedido?</h3>
+            <label><input type="radio" name="pago" value="Efectivo" checked> Efectivo</label><br>
+            <label><input type="radio" name="pago" value="Tarjeta"> Tarjeta de Crédito</label><br>
+            <label><input type="radio" name="pago" value="Junaeb"> Tarjeta Junaeb</label><br>
+            <label><input type="radio" name="pago" value="Carne"> En CARNE</label><br><br>
+            <button class="btn-accion" onclick="finalizarPedido()">Confirmar Pedido</button>
+        </div>
+    </div>
+
+    <div class="registrar local">
+        <p>Quieres regitrar tu local pincha <a href="index.html">aquí</a></p>
+
+
+    </div>
+
+    <script>
+        function finalizarPedido() {
+
+            alert("¡Pedido confirmado en PanxoYa!");
+        }
+    </script>
+</body>
+</html>
